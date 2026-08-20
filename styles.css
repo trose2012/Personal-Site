@@ -4,11 +4,7 @@ body {
   margin: 0;
   padding: 0;
   color: whitesmoke;
-}
-
-body {
   font-family: 'Comfortaa';
-  background-color: black;
 }
 
 body::before {
@@ -32,75 +28,16 @@ body::before {
   display: flex;
   justify-content: space-evenly;
   list-style: none;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-left: 0;
+  margin: 0 auto;
+  padding-top: 20px;
+  padding-bottom: 20px;
   color: whitesmoke;
   font-weight: 500;
   font-size: 20px;
   transition: 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
   flex-direction: row;
   gap: 35px;
-}
-
-.rows {
-  cursor: pointer;
-  display: flex;
-}
-
-.span {
-  width: 30px;
-  height: 4px;
-  background-color: white;
-  margin-bottom: 5px;
-  border-radius: 2px;
-  transition: 0.5s cubic-bezier(0.23, 1, 0.320, 1);
-}
-
-.burgerDiv {
-  display: none;
-}
-
-@media (max-width: 450px) {
-  .elements {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 30px;
-    list-style: none;
-    font-size: 20px;
-    font-weight: 500;
-
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    margin: 0;
-    padding: 20px;
-
-    background-color: rgba(0, 128, 0, 0.95);
-    transform: translateX(-110%);
-    transition: 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
-    z-index: 1001;
-    overflow: hidden;
-  }
-}
-
-.sidebar {
-  transform: translateX(0px);
-}
-
-.burgerDiv.active .line-0 {
-  transform: rotate(45deg) translate(4.5px, 12px);
-}
-
-.burgerDiv.active .line-1 {
-  transform: scale(0);
-}
-
-.burgerDiv.active .line-2 {
-  transform: rotate(-45deg) translateY(-7.5px);
 }
 
 .rows a,
@@ -121,22 +58,28 @@ body::before {
 
 .rows a:hover,
 .rows-highlighted a:hover {
-  color: darkcyan;
+  color: dodgerblue;
+}
+
+.profile-card {
+  align-self: center;
+  justify-self: center;
+}
+
+.boxes,
+.profile-card {
+  height: 60%;
+  width: 94%;
 }
 
 .navbar,
 .boxes {
   display: flex;
-  justify-content: space-between;
   align-items: center;
   padding: 10px 30px;
-  position: sticky;
   z-index: 1000;
   top: 20px;
   left: 0;
-  height: 60%;
-  width: 94%;
-  max-width: 2000px;
   margin: 0 auto;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
   margin-top: 30px;
@@ -147,10 +90,33 @@ body::before {
   transition: 0.4s;
 }
 
-.navbar:hover,
+.strict-box {
+  max-width: 2000px;
+}
+
+.boxes {
+  max-width: 70%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 15px;
+  left: 50%;
+  top: 0;
+  z-index: 9999;
+  box-sizing: border-box;
+  position: fixed;
+  transform: translateX(-50%);
+  width: min(100%, 500px);
+}
+
+
 .boxes:hover {
   transform: scale(1.01);
 }
+
 
 .tiny-button {
   transition: 0.4s;
@@ -192,7 +158,7 @@ body::before {
 }
 
 .nav-brand-text:hover {
-  color: darkcyan;
+  color: dodgerblue;
 }
 
 .logo-link {
@@ -223,6 +189,22 @@ body::before {
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   pointer-events: none;
+  display: inline-block;
+}
+
+.avatar-container::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  padding: 8px;
+  background: linear-gradient(135deg, #00f2fe, #4facfe, #0072ff);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+
 }
 
 
@@ -236,7 +218,7 @@ body::before {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #008b8b;
+  background: dodgerblue;
   border: 2px solid #000000;
   border-radius: 10px;
 }
@@ -247,13 +229,181 @@ body::before {
 
 
 ::selection {
-  background-color: rgba(0, 139, 139, 0.4);
-  color: #00ffff;
+  background-color: dodgerblue;
+  color: white;
   text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
 }
 
 
 ::-moz-selection {
   background-color: rgba(0, 139, 139, 0.4);
-  color: #00ffff;
+  color: dodgerblue;
+}
+
+.avatar-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-bottom: 10px;
+  animation: neonPulse 2s infinite alternate;
+}
+
+.spinny {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 0;
+}
+
+.status-dot {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 30px;
+  height: 30px;
+  background-color: #747f8d;
+  border-radius: 50%;
+  z-index: 2;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes wave {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.wave-letter:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.wave-letter:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.wave-letter:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.wave-letter:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.wave-letter:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+.wave-letter:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+.wave-letter:nth-child(7) {
+  animation-delay: 0.7s;
+}
+
+@keyframes colorWave {
+
+  0%,
+  100% {
+    color: #00ff00;
+  }
+
+  33% {
+    color: #00ffff;
+  }
+
+  66% {
+    color: #ff00ff;
+  }
+}
+
+@keyframes neonPulse {
+  0% { box-shadow: 0 0 8px dodgerblue, 0 0 10px dodgerblue; }
+  100% { box-shadow: 0 0 18px dodgerblue, 0 0 23px dodgerblue}
+}
+
+@font-face {
+  font-family: 'Frankfurter';
+  src: url('/franfurter.otf') format('opentype');
+}
+
+.wave-letter {
+  display: inline-block;
+  animation: wave 1.2s infinite ease-in-out, colorWave 3s infinite linear;
+  font-family: 'Frankfurter', 'Comfortaa', sans-serif;
+  font-size: xxx-large;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-parent {
+  position: relative;
+}
+
+.button {
+  justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  color: dodgerblue;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-family: 'Comfortaa';
+  transition-duration: 0.4s;
+  gap: 8px;
+  width: fit-content;
+  border: solid;
+  border-color: dodgerblue;
+  border-width: 5px;
+}
+
+.button:hover {
+  transform: scale(1.1);
+  color: white;
+  background-color: dodgerblue;
+}
+
+.socials {
+  transition-duration: 0.4s;
+  display: inline-block;
+}
+
+.socials:hover {
+  width: fit-content;
+  cursor: pointer;
+  transform: scale(1.2);
+}
+
+.spinny,
+.avatar-container {
+  display: inline-block;
+  position: relative;
+  transition: transform 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+.spinny:hover,
+.avatar-container:hover {
+  transform: rotate(360deg);
+}
+
+.avatar-container:hover {
+  transform: scale(1.15);
 }
