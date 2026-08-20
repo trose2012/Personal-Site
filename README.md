@@ -11,9 +11,15 @@ A modern website with tons of cool features.
 - Lots of Animations
 - 88x31 Buttons Included
 - Includes Info About Me!
-- Favs Page (Place to put my favorite stuff)
-- Basic Blog (I plan on adding Markdown support later)
 - Responsive Web Design
+
+## 👀 Coming Soon
+- About page with my favorite things there!
+- Basic Blog
+- Multiple Pages
+- Public Place on Google
+- Sitemap
+- [Page Webring](https://pagering.gideon.sh/)
 
 ## 🔧 Tech Stack
 HTML, CSS, JavaScript, and lots of Images!
@@ -32,6 +38,6 @@ A big thank you to the creators of these websites. Their websites gave me inspir
 I used no AI in this Readme.
 
 ## ⭐ Stardance
-This website was made and submitted to [Stardance](https://stardance.space).
+This website was created for and submitted to [Stardance](https://stardance.space).
 
 [View Submission](https://stardance.hackclub.com/projects/29489)
