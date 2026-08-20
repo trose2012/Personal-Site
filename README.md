@@ -1,7 +1,7 @@
 # 🌐 Personal Website
 A modern website with tons of cool features.
 
-[Put img of da website here :P]
+![Screenshot](https://raw.githubusercontent.com/trose2012/New-Personal-Website/77e36d37906a981bf35f5ca7322f3186d0616646/screenshot.png)
 
 [Live Demo](https://chr0ma.com)
 
