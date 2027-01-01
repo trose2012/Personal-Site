@@ -112,3 +112,25 @@ async function mybuttonalert() {
     console.error('Failed to copy text: ', err);
   }
 }
+
+  const owner = "trose2012";
+  const repo = "Personal-Site";
+  const branch = "Main";
+
+
+
+  fetch(`https://api.github.com/repos/${owner}/${repo}/commits/${branch}`)
+    .then(response => {
+      if (!response.ok) throw new Error("Network response was not ok");
+      return response.json();
+    })
+    .then(data => {
+      const link = document.getElementById("commit-link");
+      link.textContent = data[0].sha.slice(0, 7);
+      link.href = data[0].html_url;
+    })
+    .catch(() => {
+      const link = document.getElementById("commit-link");
+      link.textContent = "view on GitHub";
+      link.href = `https://github.com/${owner}/${repo}/commits/${branch}`;
+    });
