@@ -17,6 +17,7 @@
 - Part of the [Hack Club Pages Webring](https://pagering.gideon.sh/)
 - Blog
 - About Me Page with MORE information about me and my favorite things.
+- 
 
 ## ©️redits
 - [Bucketfish](https://bucketfish.me/) - For some ideas with the design of the website and some animations.
@@ -24,6 +25,5 @@
 - [3kh0](https://3kh0.net) - Some ideas on layout on their old website.
 - [Sander](https://sander.tf/) - Navbar ideas.
 
-## ⭐ Stardance Project
-This is a [Stardance](https://stardance.hackclub.com) project.
-[Project Link](https://stardance.hackclub.com/projects/29489)
+## 📑 Submissions
+This project was submitted to [Stardance](https://stardance.hackclub.com/projects/29489), and [Phantom](https://phantom.hackclub.com/projects/10741).
