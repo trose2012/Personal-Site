@@ -1,5 +1,6 @@
 ## 🌐 Personal Website V2
-[Demo](https://new-personal-website-steel.vercel.app/)
+|[Demo](https://chr0ma.com/)|
+|---|
 
 ![DemoIMG](https://raw.githubusercontent.com/trose2012/New-Personal-Website/refs/heads/main/screenshot.png)
 
@@ -26,5 +27,3 @@
 ## ⭐ Stardance Project
 This is a [Stardance](https://stardance.hackclub.com) project.
 [Project Link](https://stardance.hackclub.com/projects/29489)
-
-Also, I USED NO AI ON THIS README! THE ONLY AI USED IN THE ENTIRE PROEJCT WAS THE JS AND A TINY BIT OF CSS (WAY LESS THAN 30%.) PLEASE SHIPRIGHT TEAM STOP ACCUSING ME IF I DID NOTHING WRONG. Thank you.
