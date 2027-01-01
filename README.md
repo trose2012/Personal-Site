@@ -1,8 +1,12 @@
-## 🌐 Personal Website V2
-|[Demo](https://chr0ma.com/)|
+# My Personal Website
+### A sick personal website with a sci-fi theme.
+|[🌐Demo](https://chr0ma.com/)|
 |---|
 
-![DemoIMG](https://raw.githubusercontent.com/trose2012/New-Personal-Website/refs/heads/main/screenshot.png)
+<details>
+  <summary>Screenshots</summary>
+  <img src="https://raw.githubusercontent.com/trose2012/New-Personal-Website/refs/heads/main/screenshot.png" width="500">
+</details>
 
 ## 🔧 Features
 - Responsive Web Design
@@ -17,7 +21,6 @@
 - Part of the [Hack Club Pages Webring](https://pagering.gideon.sh/)
 - Blog
 - About Me Page with MORE information about me and my favorite things.
-- 
 
 ## ©️redits
 - [Bucketfish](https://bucketfish.me/) - For some ideas with the design of the website and some animations.
