@@ -111,18 +111,21 @@ async function mybuttonalert() {
   const branch = "Main";
 
 function loadCommitInfo() {
-  fetch(`https://api.github.com/repos/${owner}/${repo}/commits/${branch}`)
-    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
-    .then(data => {
-      const link = document.getElementById("commit-link");
-      link.textContent = `chr0ma.com (${data.sha.slice(0, 7)})`;
-      link.href = data.html_url;
-    })
-    .catch(() => {
-      const link = document.getElementById("commit-link");
-      if (link) {
-        link.textContent = "chr0ma.com";
-        link.href = `https://github.com/${owner}/${repo}`;
-      }
-    });
+  Promise.all([
+    fetch(`https://api.github.com/repos/${owner}/${repo}/commits/${branch}`).then(r => r.json()),
+    fetch(`https://api.github.com/repos/${owner}/${repo}/releases/latest`).then(r => r.json())
+  ])
+  .then(([commit, release]) => {
+    const link = document.getElementById("commit-link");
+    const version = release.tag_name || "";
+    link.textContent = `chr0ma.com ${version} (${commit.sha.slice(0, 7)})`;
+    link.href = commit.html_url;
+  })
+  .catch(() => {
+    const link = document.getElementById("commit-link");
+    if (link) {
+      link.textContent = "chr0ma.com";
+      link.href = `https://github.com/${owner}/${repo}`;
+    }
+  });
 }
