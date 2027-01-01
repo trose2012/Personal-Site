@@ -1,7 +1,12 @@
-## 🌐 Personal Website V2
-[Demo](https://new-personal-website-steel.vercel.app/)
+# My Personal Website
+### A sick personal website with a sci-fi theme.
+|[🌐Demo](https://chr0ma.com/)|
+|---|
 
-![DemoIMG](https://raw.githubusercontent.com/trose2012/New-Personal-Website/refs/heads/main/screenshot.png)
+<details>
+  <summary>Screenshots</summary>
+  <img src="https://raw.githubusercontent.com/trose2012/New-Personal-Website/refs/heads/main/screenshot.png" width="500">
+</details>
 
 ## 🔧 Features
 - Responsive Web Design
@@ -23,8 +28,5 @@
 - [3kh0](https://3kh0.net) - Some ideas on layout on their old website.
 - [Sander](https://sander.tf/) - Navbar ideas.
 
-## ⭐ Stardance Project
-This is a [Stardance](https://stardance.hackclub.com) project.
-[Project Link](https://stardance.hackclub.com/projects/29489)
-
-Also, I USED NO AI ON THIS README! THE ONLY AI USED IN THE ENTIRE PROEJCT WAS THE JS AND A TINY BIT OF CSS (WAY LESS THAN 30%.) PLEASE SHIPRIGHT TEAM STOP ACCUSING ME IF I DID NOTHING WRONG. Thank you.
+## 📑 Submissions
+This project was submitted to [Stardance](https://stardance.hackclub.com/projects/29489), and [Phantom](https://phantom.hackclub.com/projects/10741).
